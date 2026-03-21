@@ -259,7 +259,7 @@ box-shadow: 1px 1px 10px 4px aqua;
     font-size: 1em;
     color: #4d4d4d;
 }
-/* projects */
+/* business */
 .projects{
     display: flex;
     justify-content: center;
@@ -428,7 +428,7 @@ section.card {
   background: linear-gradient(to bottom, #c3e6ec, #a7d1d9);
   font-family: Arial, Helvetica, sans-serif;
 }
-.kop:before {
+ .kop:before {
   content: '';
   position: absolute;
   z-index: -1;
@@ -441,7 +441,7 @@ section.card {
   transform: scale(1);
   transform-origin: 50% 50%;
   transition: transform 0.35s ease-out;
-}
+} 
 .kop:hover:before {
   transform: scale(28);
 }
@@ -492,12 +492,6 @@ svg{
 	mix-blend-mode: normal;
 	transition: ease fill .5s;
 }
-
-
-
-
-
-
 /* footetr */
 .footer{
      background: rgb(29, 29, 29);
